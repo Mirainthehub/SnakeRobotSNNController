@@ -1,5 +1,5 @@
 # SnakeRobotSNNController
-TUM Bachelor Thesis Comparison of Spiking Neural Network Reinforcement Learning Methods for Autonomous Locomotion of Snake-Like Robot by Dmitry Kochikiyan under the supervision of Zhenshan Bing, M.Sc.
+This repository contains code for the dissertation work by Miranda Zhang.
 
 * src/R-STDPSnake       - contains PyDev project 
 * resources             - contains V-REP scenarios, OpenSCAD defintions, .obj meshes and textures
