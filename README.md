@@ -69,7 +69,7 @@ To use different reward functions, change between self.getAreaBasedReward() and 
 
 ### 项目简介
 
-SnakeRobotSNNController 是一项本科毕业论文工作，主题为：面向蛇形机器人自主运动的脉冲神经网络（SNN）强化学习方法比较。作者：Dmitry Kochikiyan；指导老师：Zhenshan Bing, M.Sc.
+本仓库包含 Miranda Zhang 的论文项目代码。
 
 - `src/R-STDPSnake`：PyDev 项目源码
 - `resources`：V-REP/CoppeliaSim 场景、OpenSCAD 定义、.obj 网格与纹理
@@ -79,15 +79,32 @@ SnakeRobotSNNController 是一项本科毕业论文工作，主题为：面向�
 
 过去几十年，第二代人工神经网络（ANN）在算法与硬件推动下快速发展并进入主流应用。但其在机器人、车载和移动设备等需要大量计算的场景中耗能较高，而这些自主设备通常受限于电量。第三代的脉冲神经网络（SNN）更接近生物神经元，以离散脉冲传递时空信息，具备潜在能效优势。然而，SNN 与传统 ANN 差异较大，使得直接套用第二代 ANN 的学习算法变得困难。这正是当前研究试图解决的问题。本项目对用于蛇形机器人自主运动的多种 SNN 强化学习方法进行实现与比较。
 
-### 快速开始
+### 入门
 
 先决条件：
 
 - Arch Linux（以 2019-01-15 为例）或 Ubuntu 18.04 LTS
 - Python 3
-- NEST 2.16
-- ROS Melodic Morenia
+- NEST 2.16（PyNEST Python 模块由 NEST 提供，不在 PyPI）
+- ROS Melodic Morenia（如 `rospy`、`std_msgs`、`geometry_msgs` 等 Python 包来自 ROS 安装）
 - V-REP 3.5.0（现称 CoppeliaSim）
+
+### 安装与设置
+
+可通过 pip 安装的 Python 依赖列在 `requirements.txt`。ROS 与 NEST 需通过官方安装方式完成（非 pip）。
+
+快速开始（推荐）：
+
+```
+python3 -m venv .venv
+source .venv/bin/activate  # Windows: .venv\Scripts\activate
+pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+然后确认：
+- 已安装 NEST 2.16，且在同一环境下 `python -c "import nest"` 可以正常执行。
+- 已安装并正确 source ROS Melodic（例如 `source /opt/ros/melodic/setup.bash`），以便 `rospy` 及消息包可被导入。
 
 ### 环境与参数设置
 
