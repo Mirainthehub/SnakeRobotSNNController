@@ -16,9 +16,26 @@ Prerequisites:
 
 * Latest Archlinux (on 15.01.2019) or Ubuntu 18.04 LTS
 * Python 3
-* NEST 2.16
-* ROS Melodic Morenia
-* V-REP 3.5.0
+* NEST 2.16 (PyNEST Python module is provided by NEST, not PyPI)
+* ROS Melodic Morenia (Python packages like `rospy`, `std_msgs`, `geometry_msgs` come from ROS)
+* V-REP 3.5.0 (now CoppeliaSim) 
+
+## Setup
+
+Python dependencies that can be installed via pip are listed in `requirements.txt`. ROS and NEST must be installed via their official installers (not pip).
+
+Quick start (recommended):
+
+```
+python3 -m venv .venv
+source .venv/bin/activate  # Windows: .venv\\Scripts\\activate
+pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+Then ensure:
+- NEST 2.16 is installed and `python -c "import nest"` works in the same environment.
+- ROS Melodic is installed and sourced (e.g., `source /opt/ros/melodic/setup.bash`) so `rospy` and message packages are importable.
 
 # Set Up
 
